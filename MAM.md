@@ -1,0 +1,1 @@
+https://github.com/profdrobad/HI-AI-integration-program.wiki.git
